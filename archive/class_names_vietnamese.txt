@@ -1,0 +1,70 @@
+W.224:Đường người đi bộ cắt ngang
+W.205c:Giao nhau phía bên trái
+P.102:Cấm đi ngược chiều
+R.302a:Hướng phải đi vòng chướng ngại vật
+W.205a:Giao nhau
+W.207:Giao nhau với đường không ưu tiên
+W.201a:Chỗ ngoặt nguy hiểm vòng bên trái
+P.123a:Cấm rẽ trái
+I.434a:Điểm dừng xe buýt
+R.303:Nơi giao nhau chạy theo vòng xuyến
+P.130:Cấm đỗ xe
+I.409:Chỗ quay xe
+R.415a:Biển gộp làn đường theo phương tiện
+W.245a:Biển cảnh báo đi chậm
+P.106a_Xe_tai:Cấm xe tải
+W.203c:Đường bị hẹp bên phải
+P.117:Hạn chế chiều cao
+P.124a:Cấm quay đầu trái
+P.107:Cấm xe buýt hoặc xe tải
+P.124d:Cấm rẽ phải và quay đầu xe
+P.103a:Cấm xe cơ giới
+W.203b:Đường bị hẹp bên trái
+W.221b:Đường có gờ giảm tốc
+P.111:Cấm xe gắn máy, xe ba bánh
+P.129:Kiểm tra
+S.505a_Xe_may:Cấm xe máy
+W.246a:Chú ý chướng ngại vật
+W.225:Nguy hiểm trẻ em
+S.505a_Xe_tai_va_cong:Cấm xe tải và xe công
+P.104:Cấm mô tô
+S.505a_Xe_tai:Cấm xe tải
+I.Camera:Kiểm soát bằng camera
+P.123b:Cấm rẽ phải
+W.202b:Nhiều chỗ ngoặt nguy hiểm liên tiếp - bắt đầu bên phải
+B.8a:Cấm xe sơ-mi-rơ-moóc
+P.137:Cấm rẽ trái, rẽ phải
+P.139:Cấm đi thẳng và rẽ phải
+W.205b:Giao nhau phía bên phải
+P.127_50:Tốc độ tối đa 50km/h
+P.127_60:Tốc độ tối đa 60km/h
+P.127_80:Tốc độ tối đa 80km/h
+P.127_40:Tốc độ tối đa 40km/h
+P.127_20:Tốc độ tối đa 20km/h
+R.301e:Hướng phải đi theo (trái)
+W.239b:Chiều cao tĩnh không thực tế
+W.233:Cảnh báo nguy hiểm khác
+I.407a:Đường một chiều
+P.131a:Cấm đỗ xe
+P.124b1:Cấm quay đầu xe
+W.210:Giao đường sắt có rào chắn
+P.124c:Cấm rẽ trái và quay đầu xe
+W.201b:Chỗ ngoặt nguy hiểm vòng bên phải
+W.246c:Chú ý chướng ngại vật (rẽ vòng tránh sang phải)
+P.112:Cấm người đi bộ
+P.110a:Cấm xe đạp
+W.217:Cảnh báo nguy hiểm sạt lở
+R.412a:Tốc độ tối đa trên từng làn đường
+P.117_4.1m:Giới hạn chiều cao 4.1m
+P.117_2m:Giới hạn chiều cao 2m
+P.115_10T:Giới hạn trọng lượng trên 10 tấn
+P.128:Cấm bóp còi
+I.408_oto_xemay:Bãi đậu xe (ô tô, xe máy)
+R.411_oto:Ô tô đi thẳng
+R.411_xemay:Xe máy đi thẳng
+I.401:Bắt đầu đường ưu tiên
+P.107a:Cấm xe buýt
+P.136:Cấm đi thẳng
+W.207d:Giao nhau với đường không ưu tiên bên phải
+R.301a:Hướng đi thẳng phải theo
+P.114:Cấm xe tải và xe thô sơ do súc vật kéo

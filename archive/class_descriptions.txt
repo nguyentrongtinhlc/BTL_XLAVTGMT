@@ -1,0 +1,52 @@
+W.224:Biển cảnh báo nguy hiểm, báo trước đoạn đường có người đi bộ sang ngang. Người lái xe phải giảm tốc độ, nhường đường cho người đi bộ. Thường đặt gần trường học, khu dân cư.
+W.205c:Báo hiệu sắp tới đoạn có đường nhánh giao từ bên trái, cần quan sát kỹ
+P.102:Cấm tất cả phương tiện đi vào theo chiều ngược lại. Đặt ở đầu đường một chiều hoặc nơi chia luồng.
+R.302a:Biển hiệu lệnh, yêu cầu phương tiện phải đi vòng sang phải chướng ngại vật phía trước.
+W.205a:Báo hiệu sắp tới ngã tư (đường giao nhau), cần giảm tốc, chú ý các xe từ hướng khác.
+W.207:Báo hiệu sắp giao với đường không ưu tiên, xe bạn đang đi trên đường ưu tiên. Tuy nhiên vẫn phải quan sát cẩn thận.
+W.201a:Báo hiệu sắp tới đoạn cua gấp sang trái, tầm nhìn hạn chế, cần giảm tốc và giữ làn.
+P.123a:Cấm mọi phương tiện rẽ trái tại vị trí đặt biển. Vẫn được phép đi thẳng hoặc rẽ phải.
+I.434a:Biển chỉ dẫn, nơi xe buýt dừng đón/trả khách. Không được dừng, đỗ cản trở xe buýt hoạt động.
+R.303:Yêu cầu các xe chạy theo vòng tròn, nhường đường cho xe bên trái khi vào vòng xuyến.
+P.130:cấm cả dừng xe và đỗ xe (stopping and parking). "Dừng xe" là trạng thái đứng yên tạm thời của phương tiện giao thông trong một khoảng thời gian cần thiết để xếp, dỡ hàng hóa hoặc đón, trả khách.
+I.409:Biển chỉ dẫn, báo nơi được phép quay đầu xe. Chỉ quay đầu tại vị trí có biển này để đảm bảo an toàn.
+R.415a:Biển hiệu lệnh, chỉ rõ làn đường dành riêng cho từng loại phương tiện (ô tô, xe máy, xe thô sơ...).
+W.245a:Báo trước đoạn đường nguy hiểm, yêu cầu giảm tốc độ, chú ý quan sát (đường xấu, cong, khu dân cư…).
+P.106a*Xe tải:Cấm xe tải (theo trọng tải quy định) đi vào đoạn đường có biển. Xe con, xe khách được phép nếu không có biển khác.
+W.203c:Báo đoạn đường phía trước bị thu hẹp về bên phải, cần giữ làn, giảm tốc, tránh vượt.
+P.117*:Cấm các phương tiện có chiều cao vượt quá giới hạn ghi trên biển đi qua (ví dụ: cầu, hầm).
+P.124a*:Cấm quay đầu xe sang bên trái tại nơi đặt biển. Thường đặt ở ngã ba hoặc chỗ hẹp nguy hiểm.
+P.107:Cấm xe buýt và xe tải đi vào, chỉ cho phép các loại xe khác.
+P.124d:Cấm rẽ phải và quay đầu tại điểm có biển. Phải đi thẳng hoặc rẽ trái nếu có hướng cho phép.
+P.103a:Cấm tất cả xe cơ giới (ô tô, xe máy, xe ba bánh có động cơ) đi vào. Xe thô sơ vẫn được phép.
+W.203b:Báo hiệu đường phía trước bị hẹp về bên trái, giảm tốc, tránh vượt.
+W.221b:Báo trước đoạn đường có gờ giảm tốc hoặc mô phỏng giảm tốc. Giảm tốc độ khi qua.
+P.111:Cấm xe gắn máy, xe ba bánh lưu thông vào đoạn đường có biển.
+P.129:Báo hiệu nơi kiểm tra phương tiện (cảnh sát giao thông, trạm kiểm soát). Xe phải giảm tốc và chấp hành hiệu lệnh.
+S.505a*Xe máy:Biển phụ chỉ rõ loại xe bị cấm – trong trường hợp này là xe máy.
+W.246a:Báo trước đoạn đường có chướng ngại vật giữa đường hoặc phía trước, yêu cầu đi chậm, quan sát kỹ.
+W.225:Cảnh báo khu vực có trẻ em qua lại (trường học, sân chơi...), cần giảm tốc và quan sát kỹ.
+S.505a*Xe tải và công:Biển phụ ghi rõ loại xe bị cấm — xe tải và xe công (đặc chủng) không được đi vào.
+P.104:Cấm xe mô tô hai bánh (kể cả xe phân khối lớn) đi vào đoạn đường đó.
+S.505a*Xe tải:Biển phụ ghi rõ loại phương tiện bị cấm là xe tải.
+Camera:Báo khu vực có hệ thống camera giám sát giao thông, ghi hình và xử lý vi phạm.
+P.123b:Cấm mọi phương tiện rẽ phải tại vị trí đặt biển. Chỉ được đi thẳng hoặc rẽ trái nếu không có biển khác.
+W.202b:Báo hiệu liên tiếp nhiều khúc cua (bắt đầu bằng cua phải), yêu cầu giảm tốc độ, bám làn.
+B.8a:Cấm xe đầu kéo rơ-moóc đi vào đoạn đường có biển. Xe tải đơn được phép nếu không có biển khác.
+P.137:Cấm rẽ cả hai phía, chỉ được đi thẳng qua nút giao.
+P.139:Cấm đi thẳng và rẽ phải, chỉ được rẽ trái hoặc quay đầu nếu được phép.
+W.205b:Báo hiệu sắp tới đoạn có đường nhánh giao từ bên phải, cần quan sát kỹ
+P.127*50:Giới hạn tốc độ tối đa 50 km/h cho tất cả phương tiện trừ khi có biển phụ chỉ khác.
+P.127*60:Tốc độ tối đa cho phép 60 km/h, vượt quá sẽ bị xử phạt.
+P.127*80:Tốc độ tối đa 80 km/h – thường áp dụng ở quốc lộ hoặc cao tốc.
+P.127*40:Giới hạn tốc độ 40 km/h, thường ở khu đông dân cư hoặc đường hẹp.
+R.301e:Biển hiệu lệnh, buộc phương tiện chỉ được đi theo hướng mũi tên (trái). Không được rẽ phải hay đi thẳng.
+W.239b*:Báo trước đoạn đường có chiều cao thực tế thấp hơn bình thường, nguy hiểm cho xe cao.
+W.233:Biển cảnh báo nguy hiểm không xác định cụ thể, có thể có biển phụ ghi rõ lý do (đá rơi, thú qua đường...).
+I.407a:Biển chỉ dẫn, báo hiệu đường lưu thông một chiều theo hướng mũi tên.
+P.131a:Biển báo này chỉ cấm đỗ xe (parking). "Đỗ xe" được hiểu là việc để xe ở một vị trí trong khoảng thời gian lâu hơn mức cần thiết để xếp dỡ hàng hóa hoặc đón, trả khách, và người lái xe rời khỏi vị trí lái.
+P.124b1:Cấm quay đầu tại vị trí đặt biển (dù có thể rẽ trái).
+W.210:Báo hiệu sắp đến đường sắt giao cắt có rào chắn, phải giảm tốc và dừng khi có tín hiệu đóng chắn.
+P.124c:Cấm rẽ trái và quay đầu, chỉ được đi thẳng hoặc rẽ phải.
+W.201b:Báo sắp đến khúc cua gấp sang phải, phải giảm tốc và giữ làn.
+W.246c:Báo có chướng ngại vật giữa đường, xe phải rẽ vòng sang phải để tránh.

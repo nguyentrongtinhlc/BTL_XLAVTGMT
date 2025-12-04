@@ -1,0 +1,14 @@
+# Môi trường ảo của Python - Rất nặng và không cần thiết
+venv/
+/venv/
+
+# Thư mục chứa kết quả huấn luyện - Cực kỳ nặng
+runs/
+
+# Các file cache của Python
+__pycache__/
+*.pyc
+
+# Các file tạm của hệ điều hành
+.DS_Store
+Thumbs.db
